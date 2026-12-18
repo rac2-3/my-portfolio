@@ -1,7 +1,7 @@
 export const portfolioData = {
   personal: {
     name: "Raj Tilak Singh",
-    role: "MCA AI/ML Student",
+    role: "BCA Student",
     bio: "I build intelligent AI-powered applications using Machine Learning, Deep Learning and Full Stack technologies. Passionate about solving real-world problems through clean, scalable and innovative solutions.",
     cvUrl: "/Raj_Tilak_Singh_CV.pdf",
     socials: [
@@ -42,16 +42,6 @@ export const portfolioData = {
   ],
   education: [
     {
-      id: 1,
-      degree: "Master of Computer Application (MCA)",
-      specialization: "Artificial Intelligence and Machine Learning",
-      institution: "K.R. Mangalam University",
-      location: "Gurugram, Haryana",
-      date: "Expected July 2027",
-      status: "Pursuing",
-      description: "Focusing on Deep Neural Networks, Computer Vision, Natural Language Processing, and Advanced Software Engineering."
-    },
-    {
       id: 2,
       degree: "Bachelor of Computer Application (BCA)",
       specialization: "Computer Applications & Software Development",
@@ -64,6 +54,20 @@ export const portfolioData = {
     }
   ],
   experience: [
+    {
+      id: 1,
+      role: "Data Analytics Intern",
+      company: "BharatCares - AICTE — IBM SkillsBuild",
+      duration: "17th Aug 2026 - 30th Sep 2026",
+      type: "Internship",
+      description: [
+        "Performed data cleaning, data wrangling, and data preprocessing for analysis.",
+        "Conducted Exploratory Data Analysis (EDA) to identify patterns and generate data-driven insights.",
+        "Applied predictive modeling and supervised machine learning techniques, including regression and classification.",
+        "Explored unsupervised learning and clustering techniques and created data visualizations using Power BI/Tableau."
+      ],
+      techStack: ["Python", "Power BI", "Tableau", "Scikit-learn", "Pandas"]
+    },
     {
       id: 1,
       role: "Full Stack Developer",
@@ -131,7 +135,16 @@ export const portfolioData = {
       techStack: ["HTML5", "CSS3", "JavaScript", "jQuery"],
       github: "https://github.com/rac2-3/FruitSlice-Game-jQuery-",
       live: "https://fruit-slice-game-jquery.vercel.app/"
-    }    
+    },
+    {
+      id: 4,
+      title: "AI Real-Time Gym Coach",
+      category: "AI/ML",
+      description: "Developed a real-time AI fitness coach using MediaPipe pose estimation and Python to detect exercise movements, count repetitions, and analyze workout form. Features detectors for five exercises (Squats, Push-ups, Biceps Curls, Shoulder Press, and Lunges) with live metrics, proactive Groq LLM & gTTS voice coaching, and a SQLite-backed workout history in an interactive Streamlit interface.",
+      techStack: ["Python", "Streamlit", "MediaPipe", "OpenCV", "Groq", "LLM", "gTTS", "SQLite"],
+      github: "https://github.com/rac2-3/Realtime-Voice-Video-AI-GYM-Trainer",
+      live: "https://ai-realtime-gym-coach-web-ten.vercel.app/"
+    }   
   ],
   contact: {
     phone: "(+91) 8210533569",
