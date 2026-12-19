@@ -15,7 +15,7 @@ const Footer = () => {
             Raj Tilak<span className="text-accent">.</span>
           </h2>
           <p className="text-xs text-white/50 mt-1">
-            MCA AI/ML & Full Stack Developer
+            AI & ML & Full Stack Developer
           </p>
         </div>
 
@@ -61,7 +61,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="text-xs text-white/50 text-center md:text-right">
-          <p>© {new Date().getFullYear()} Raj Tilak Singh. All rights reserved.</p>
+          <p>ï¿½ {new Date().getFullYear()} Raj Tilak Singh. All rights reserved.</p>
         </div>
 
       </div>

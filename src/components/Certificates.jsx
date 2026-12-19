@@ -19,7 +19,7 @@ const Certificates = () => {
           </h2>
           <div className="w-20 h-1 bg-accent rounded-full mt-4" />
           <p className="max-w-[600px] text-white/70 mt-4 text-base">
-            Verified industry certifications in Data Analytics, Machine Learning, and Database Architecture.
+            Verified industry certifications in Generative & Agentic AI, Machine Learning, and Databases.
           </p>
         </div>
 

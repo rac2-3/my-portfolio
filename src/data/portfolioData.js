@@ -85,11 +85,11 @@ export const portfolioData = {
   certificates: [
     {
       id: 1,
-      title: "Data Analyst",
-      company: "Deloitte",
-      date: "November 21st, 2025",
-      link: "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_FMqtCFPSSqJ2uHsbt_1763754956702_completion_certificate.pdf",
-      skills: ["Data Analysis", "Data Visualization", "Business Analytics", "Deloitte Methodology"]
+      title: "Azure AI Apps and Agents Developer Associate",
+      company: "Microsoft",
+      date: "21 August 2026",
+      link: "https://learn.microsoft.com/en-in/users/RajTilakSingh-2129/credentials/BD7B31F0CE91E7DC?ref=https%3a%2f%2fwww.linkedin.com%2f",
+      skills: ["Azure AI solution", "Generative AI and agentic solutions", "Computer vision", "Text analysis", "Information extraction"]
     },
     {
       id: 2,
@@ -106,6 +106,14 @@ export const portfolioData = {
       date: "29 June 2026",
       link: "https://www.credly.com/badges/43d4e989-b54c-49e7-94d9-80e2c3afbcee/public_url",
       skills: ["NoSQL Databases", "MongoDB CRUD", "Aggregation Pipelines", "Data Modeling"]
+    },
+    {
+      id: 4,
+      title: "Agentic AI Certified Foundations Associate",
+      company: "Oracle",
+      date: "04 August 2026",
+      link: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=02081E459489EFDF3A0148B76263D82C262F97EB126180B0CD96439B346A48D8",
+      skills: ["Artificial Intelligence", "Generative AI", "LangChain", "Model Context Protocol", "OCI"]
     }
   ],
   projects: [
